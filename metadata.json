@@ -1,0 +1,6 @@
+{
+  "name": "DemoScope — Разбор игры CS2",
+  "description": "Интерактивный разбор демки, скриншотов и описаний раундов Counter-Strike 2: оценка геймсенса, позиционирования, ошибок и персональный план тренировок.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
